@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d12"><meta name="description" content="Royal Bet RP: experiência demonstrativa de cassino com créditos fictícios.">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Royal Bet | Cassino RP</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="auth-screen" id="authScreen">
+  <div class="auth-card">
+    <div class="auth-crown">♛</div><div class="auth-kicker">ROYAL BET • EXPERIÊNCIA RP</div>
+    <h1 id="authTitle">Bem-vindo de volta</h1><p id="authSubtitle">Entre na sua conta para acessar o cassino demonstrativo.</p>
+    <div class="auth-tabs"><button class="active" id="loginTab" type="button">Entrar</button><button id="registerTab" type="button">Criar conta</button></div>
+    <form id="authForm" autocomplete="on">
+      <label for="authUsername">NOME DE USUÁRIO</label><input id="authUsername" name="username" minlength="3" maxlength="20" autocomplete="username" placeholder="Seu usuário" required>
+      <label for="authPassword">SENHA</label><input id="authPassword" name="password" type="password" minlength="4" autocomplete="current-password" placeholder="Sua senha" required>
+      <button class="btn btn-gold auth-submit" id="authSubmit" type="submit">Entrar no Royal Bet <span>→</span></button>
+    </form>
+    <div class="auth-message" id="authMessage" role="status"></div>
+    <div class="auth-disclaimer">Conta demonstrativa salva somente neste navegador. Não use uma senha real ou reutilizada. Sem dinheiro real.</div>
+  </div>
+</div>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#inicio" aria-label="Royal Bet início"><span class="brand-mark">♛</span><span>ROYAL<span class="brand-gold">BET</span><small>EXPERIÊNCIA RP</small></span></a>
+    <div class="side-label">MENU PRINCIPAL</div>
+    <nav class="nav" aria-label="Navegação principal">
+      <button class="nav-link active" data-page="inicio"><span>⌂</span> Visão geral</button>
+      <button class="nav-link" data-page="cassino"><span>♠</span> Cassino</button>
+      <button class="nav-link" data-page="carteira"><span>▣</span> Carteira</button>
+      <button class="nav-link" data-page="historico"><span>◷</span> Histórico</button>
+      <button class="nav-link" data-page="perfil"><span>♙</span> Meu perfil</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="safe-card"><span class="safe-icon">◇</span><b>Ambiente de demonstração</b><p>Créditos fictícios. Sem dinheiro real, depósitos ou saques.</p></div><div class="version">ROYAL BET <span>•</span> V3.0</div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="mobile-brand"><span>♛</span> ROYAL<span>BET</span></div><div class="welcome"><span class="eyebrow">SEJA BEM-VINDO AO</span><strong>Royal Bet <i>♛</i></strong></div><div class="top-actions"><button class="install-btn" id="installBtn" hidden>⇩ <span>Instalar app</span></button><div class="balance-pill"><span class="coin">✦</span><div><small>SEU SALDO</small><strong id="topBalance">1.250</strong></div><span class="credits">CR</span></div><button class="avatar" id="avatarButton" aria-label="Abrir perfil">L</button><button class="logout-btn" id="logoutButton" title="Sair da conta">Sair</button></div></header>
+    <section class="page active" id="page-inicio">
+      <div class="hero"><div class="hero-copy"><div class="hero-tag"><span class="live-dot"></span> UM UNIVERSO DE ENTRETENIMENTO RP</div><h1>Entre no jogo.<br><em>Viva a experiência.</em></h1><p>Explore os jogos Royal Bet em um ambiente moderno, feito para sua diversão no roleplay.</p><div class="hero-actions"><button class="btn btn-gold" data-go="cassino">Explorar cassino <span>↗</span></button><button class="btn btn-glass" data-go="carteira">Minha carteira</button></div></div><div class="hero-art"><div class="halo"></div><div class="crown-big">♛</div><div class="floating-chip chip-a">✦ <small>ROYAL</small></div><div class="floating-chip chip-b">♠</div><div class="hero-orbit"></div></div><div class="hero-index">01 <span>/</span> ROYAL EXPERIENCE</div></div>
+      <div class="stats-grid"><article class="stat-card"><div class="stat-icon">◈</div><div><small>SALDO DISPONÍVEL</small><strong id="homeBalance">1.250 <i>CR</i></strong></div><span class="stat-decoration">✦</span></article><article class="stat-card"><div class="stat-icon">♧</div><div><small>RODADAS JOGADAS</small><strong id="roundCount">0</strong></div><span class="stat-decoration">♧</span></article><article class="stat-card"><div class="stat-icon">♕</div><div><small>STATUS DA CONTA</small><strong class="status-ok">ATIVA</strong></div><span class="stat-decoration">♕</span></article></div>
+      <div class="section-heading"><div><span class="eyebrow">ESCOLHA SUA EXPERIÊNCIA</span><h2>Jogos em destaque</h2></div><button class="text-btn" data-go="cassino">Ver todos <span>→</span></button></div>
+      <div class="game-grid featured-grid">
+        <button class="game-card game-slots" data-game="slots"><span class="game-badge">POPULAR</span><span class="game-art">🎰</span><span class="game-info"><b>Royal Slots</b><small>Gire e descubra</small></span><span class="game-arrow">↗</span></button>
+        <button class="game-card game-roulette" data-game="roulette"><span class="game-art">🎡</span><span class="game-info"><b>Roleta Royal</b><small>Faça sua escolha</small></span><span class="game-arrow">↗</span></button>
+        <button class="game-card game-crash" data-game="crash"><span class="game-badge badge-new">EM ALTA</span><span class="game-art">🚀</span><span class="game-info"><b>Crash</b><small>Decida quando parar</small></span><span class="game-arrow">↗</span></button>
+        <button class="game-card game-dice" data-game="dice"><span class="game-art">🎲</span><span class="game-info"><b>Dados</b><small>Desafie a sorte</small></span><span class="game-arrow">↗</span></button>
+      </div>
+      <div class="bottom-grid"><article class="promo-card"><div><span class="eyebrow">SUA CONTA, SEU ESPAÇO</span><h3>Uma experiência<br><em>do seu jeito.</em></h3><p>Personalize seu perfil e acompanhe suas atividades no Royal Bet.</p><button class="btn btn-outline" data-go="perfil">Editar perfil <span>→</span></button></div><div class="promo-symbol">♛</div></article><article class="notice-card"><div class="notice-icon">ⓘ</div><div><b>Sobre o Royal Bet RP</b><p>Este é um projeto demonstrativo. Os créditos são fictícios e ficam salvos apenas neste navegador. Não existe conexão com bancos, Pix ou prêmios em dinheiro.</p></div></article></div>
+    </section>
+    <section class="page" id="page-cassino"><div class="page-heading"><div><span class="eyebrow">ROYAL BET ARCADE</span><h1>Nosso <em>cassino</em></h1><p>Escolha um jogo e aproveite a experiência com créditos fictícios.</p></div><div class="mini-balance">✦ <span id="casinoBalance">1.250 CR</span></div></div><div class="game-grid all-games"><button class="game-card game-slots" data-game="slots"><span class="game-badge">POPULAR</span><span class="game-art">🎰</span><span class="game-info"><b>Royal Slots</b><small>Caça-níqueis</small></span><span class="game-arrow">↗</span></button><button class="game-card game-roulette" data-game="roulette"><span class="game-art">🎡</span><span class="game-info"><b>Roleta Royal</b><small>Roleta demonstrativa</small></span><span class="game-arrow">↗</span></button><button class="game-card game-crash" data-game="crash"><span class="game-badge badge-new">EM ALTA</span><span class="game-art">🚀</span><span class="game-info"><b>Crash</b><small>Foguete e multiplicador</small></span><span class="game-arrow">↗</span></button><button class="game-card game-dice" data-game="dice"><span class="game-art">🎲</span><span class="game-info"><b>Dados</b><small>Maior ou menor</small></span><span class="game-arrow">↗</span></button><button class="game-card game-cards" data-game="cards"><span class="game-art">🂡</span><span class="game-info"><b>21 Royal</b><small>Cartas</small></span><span class="game-arrow">↗</span></button><button class="game-card game-horses" data-game="horses"><span class="game-art">🏇</span><span class="game-info"><b>Grande Prêmio</b><small>Corrida de cavalos</small></span><span class="game-arrow">↗</span></button></div><div class="disclaimer">◇ Todos os jogos são simulações locais de roleplay. Resultados aleatórios, sem valor monetário.</div></section>
+    <section class="page" id="page-carteira"><div class="page-heading"><div><span class="eyebrow">CENTRAL FINANCEIRA FICTÍCIA</span><h1>Minha <em>carteira</em></h1><p>Gerencie seus créditos de demonstração.</p></div></div><div class="wallet-hero"><div><span class="eyebrow">SALDO TOTAL DE DEMONSTRAÇÃO</span><strong id="walletBalance">1.250 <small>CR</small></strong><p>Créditos virtuais sem conversão em dinheiro.</p></div><div class="wallet-emblem">✦</div></div><div class="wallet-columns"><article class="panel"><span class="eyebrow">OPÇÕES DA CARTEIRA</span><h3>Adicionar créditos</h3><p>Você pode restaurar seu saldo de demonstração para continuar testando os jogos.</p><button class="btn btn-gold" id="restoreCredits">Restaurar saldo inicial <span>＋</span></button></article><article class="panel"><span class="eyebrow">INFORMAÇÕES</span><h3>Sem integração bancária</h3><p>O Royal Bet não recebe pagamentos, não realiza saques e não está conectado ao KGM BANK ou a qualquer instituição financeira.</p><span class="tag-safe">◇ AMBIENTE SIMULADO</span></article></div></section>
+    <section class="page" id="page-historico"><div class="page-heading"><div><span class="eyebrow">SUAS ATIVIDADES</span><h1>Meu <em>histórico</em></h1><p>Acompanhe as movimentações fictícias desta sessão.</p></div><button class="btn btn-outline" id="clearHistory">Limpar histórico</button></div><div class="panel history-panel"><div class="history-head"><b>ATIVIDADE RECENTE</b><span>TIPO / CRÉDITOS</span></div><div id="historyList" class="history-list"><div class="empty-state">✧<b>Nenhuma atividade por aqui</b><span>Quando você jogar, os registros aparecerão nesta área.</span></div></div></div></section>
+    <section class="page" id="page-perfil"><div class="page-heading"><div><span class="eyebrow">IDENTIDADE NO ROLEPLAY</span><h1>Meu <em>perfil</em></h1><p>Configure como você aparece no Royal Bet.</p></div></div><div class="profile-panel panel"><div class="profile-avatar" id="profileInitial">L</div><div class="profile-fields"><label for="playerName">NOME DO PERSONAGEM</label><input id="playerName" maxlength="24" placeholder="Digite seu nome no RP"><label for="playerTag">IDENTIFICAÇÃO / APELIDO</label><input id="playerTag" maxlength="20" placeholder="Ex.: VIP Royal"><button class="btn btn-gold" id="saveProfile">Salvar alterações <span>✓</span></button><small id="profileFeedback">Seus dados ficam salvos apenas neste dispositivo.</small></div></div></section>
+    <footer class="footer">ROYAL BET RP <span>•</span> PROJETO FICTÍCIO DE ENTRETENIMENTO <span>•</span> V3.0</footer>
+  </main>
+</div>
+<div class="mobile-nav"><button class="active" data-page="inicio">⌂<small>Início</small></button><button data-page="cassino">♠<small>Cassino</small></button><button data-page="carteira">▣<small>Carteira</small></button><button data-page="historico">◷<small>Histórico</small></button><button data-page="perfil">♙<small>Perfil</small></button></div>
+<div class="modal-backdrop" id="gameModal" aria-hidden="true"><section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-x" id="closeGame" aria-label="Fechar">×</button><div class="modal-kicker">ROYAL BET • JOGO DEMONSTRATIVO</div><h2 id="modalTitle">Royal Slots</h2><p class="modal-desc" id="modalDesc">Use créditos fictícios para jogar.</p><div id="gameContent"></div><div class="modal-foot"><span>✦ SALDO <b id="modalBalance">1.250 CR</b></span><span>SEM VALOR MONETÁRIO</span></div></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body></html>

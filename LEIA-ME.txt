@@ -1,0 +1,19 @@
+ROYAL BET V3.0 - INSTALACAO NO GITHUB PAGES
+
+1. Extraia o ZIP.
+2. Abra a pasta ROYAL-BET.
+3. Envie TODOS os arquivos e a pasta assets para a raiz do repositorio GitHub (nao envie a pasta ROYAL-BET inteira como uma subpasta).
+4. Confirme que index.html aparece na raiz do repositorio.
+5. No GitHub, entre em Settings > Pages.
+6. Em Build and deployment, escolha Deploy from a branch, branch main e pasta /(root). Salve.
+7. Aguarde a publicacao e abra o link https://SEU-USUARIO.github.io/Royal-Bet/ .
+8. Para forcar a atualizacao do app instalado, feche e abra novamente ou limpe os dados do site no navegador.
+
+LOGIN:
+- Crie uma conta pela aba Criar conta.
+- Contas, saldo e historico ficam salvos somente no navegador/dispositivo atual.
+- Nao use senha pessoal ou reutilizada. O login e demonstrativo, nao e autenticacao de servidor.
+- Para contas sincronizadas entre pessoas/dispositivos sera necessario backend e banco de dados.
+
+IMPORTANTE:
+Projeto ficticio de roleplay. Todos os jogos usam creditos sem valor monetario. Nao ha depositos, saques, pagamentos ou premios em dinheiro.
